@@ -98,6 +98,8 @@ Wrong PIN withdrawal: false
 Successful withdrawal: true
 Transfer: true
 Withdrawal larger than balance: false
+Top-up before daily-limit test: true
+Daily-limit withdrawal: true
 Daily limit exceeded: false
 PIN change: true
 Invalid phone caught: Phone number must be 10 digits starting with 0.
