@@ -11,7 +11,7 @@ public class WalletTest {
         show("Transfer", ama.transfer(kojo, 300, "1234"));
         show("Withdrawal larger than balance", kojo.withdraw(5000, "5678"));
         show("Top-up before daily-limit test", ama.deposit(5000));
-        show("Daily-limit withdrawal", ama.withdraw(5000, "1234"));
+        show("Daily-limit withdrawal", ama.withdraw(4200, "1234"));
         show("Daily limit exceeded", ama.withdraw(1, "1234"));
         show("PIN change", ama.changePin("1234", "4321"));
         try { new MoMoWallet("Invalid", "1234567890", "1111"); }
