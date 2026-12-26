@@ -92,7 +92,17 @@ Question 1 should demonstrate the following cases:
 Paste the actual output produced by `WalletTest` below after the implementation is complete. The values must match the program's real output.
 
 ```text
-[Paste the complete WalletTest output here]
+Valid deposit: true
+Invalid deposit: false
+Wrong PIN withdrawal: false
+Successful withdrawal: true
+Transfer: true
+Withdrawal larger than balance: false
+Daily limit exceeded: false
+PIN change: true
+Invalid phone caught: Phone number must be 10 digits starting with 0.
+Ama Mensah (024****567): GHS 1200.00
+Kojo Addo (055****543): GHS 300.00
 ```
 
 ### Question 1 README answer
