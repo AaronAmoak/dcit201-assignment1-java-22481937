@@ -2,7 +2,7 @@
 
 **Student name:** Amoak Aaron  
 **Student ID:** 22481937  
-**Repository:** https://github.com/REPLACE_WITH_GITHUB_USERNAME/dcit201-assignment1-java-22481937
+**Repository:** https://github.com/AaronAmoak/dcit201-assignment1-java-22481937
 
 ## Assignment status
 
